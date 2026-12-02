@@ -1,0 +1,21 @@
+{
+ "corpus": "br/goias/acts",
+ "path": "brazil/goias/acts",
+ "acts": 2689,
+ "future_branch": "futuro",
+ "publisher": "Secretaria de Estado da Casa Civil de Goiás (Legisla Goiás)",
+ "name": "Goiás",
+ "code": "BR-GO",
+ "language": "pt",
+ "coverage": "2689 acts, 2689 dated versions from 1990-03-14 to 2026-11-04; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "1990-03-14",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Secretaria de Estado da Casa Civil de Goiás (Legisla Goiás).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
